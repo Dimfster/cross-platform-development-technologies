@@ -94,3 +94,4 @@
 /Users/user/Documents/Зимин Дмитрий/7 семестр/Технологии кроссплатформенной разработки/Лаба №1/MvcMovie/obj/Debug/net9.0/MvcMovie.pdb
 /Users/user/Documents/Зимин Дмитрий/7 семестр/Технологии кроссплатформенной разработки/Лаба №1/MvcMovie/obj/Debug/net9.0/MvcMovie.genruntimeconfig.cache
 /Users/user/Documents/Зимин Дмитрий/7 семестр/Технологии кроссплатформенной разработки/Лаба №1/MvcMovie/obj/Debug/net9.0/ref/MvcMovie.dll
+/Users/user/Documents/Зимин Дмитрий/7 семестр/Технологии кроссплатформенной разработки/Лаба №1/MvcMovie/obj/Debug/net9.0/MvcMovie.sourcelink.json
